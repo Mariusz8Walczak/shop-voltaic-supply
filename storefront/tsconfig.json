@@ -1,0 +1,19 @@
+{
+  "extends": "../tsconfig.base.json",
+  "include": [
+    "app",
+    ".react-router/types/**/*",
+    "*.ts",
+    "tests"
+  ],
+  "compilerOptions": {
+    "types": [
+      "node",
+      "vite/client"
+    ],
+    "rootDirs": [
+      ".",
+      "./.react-router/types"
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "registryVersion": "2026.12.5",
+  "categories": [
+    "all",
+    "electronics"
+  ],
+  "profiles": [
+    {
+      "id": "eu",
+      "label": "Unia Europejska",
+      "countries": [
+        "DE"
+      ],
+      "rules": [
+        {
+          "id": "eu.battery.info",
+          "category": "electronics",
+          "severity": "warn",
+          "legalRef": "eu.battery",
+          "component": "BatteryInfo",
+          "fields": [
+            "compliance.battery.chemistry",
+            "compliance.battery.wh",
+            "compliance.battery.removable"
+          ],
+          "productTypes": [
+            "earbuds",
+            "headphones",
+            "laptop",
+            "phone",
+            "power-bank",
+            "speaker",
+            "tablet"
+          ]
+        },
+        {
+          "id": "eu.ce.declaration",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "eu.ce",
+          "component": "CeDeclaration",
+          "fields": [
+            "compliance.ceDeclarationUrl"
+          ]
+        },
+        {
+          "id": "eu.common-charger.pictogram",
+          "category": "electronics",
+          "severity": "warn",
+          "legalRef": "eu.common-charger",
+          "component": "ChargerPictogram",
+          "fields": [
+            "compliance.charger.included",
+            "compliance.charger.minW",
+            "compliance.charger.maxW",
+            "compliance.charger.usbPd"
+          ],
+          "productTypes": [
+            "earbuds",
+            "headphones",
+            "keyboard",
+            "laptop",
+            "mouse",
+            "phone",
+            "speaker",
+            "tablet"
+          ]
+        },
+        {
+          "id": "eu.energy-label.eprel",
+          "category": "electronics",
+          "severity": "warn",
+          "legalRef": "eu.energy-label",
+          "component": "EnergyLabelEU",
+          "fields": [
+            "compliance.energyLabelEu.eprelId"
+          ],
+          "productTypes": [
+            "monitor",
+            "phone",
+            "tablet",
+            "tv"
+          ]
+        },
+        {
+          "id": "eu.energy-label.label",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "eu.energy-label",
+          "component": "EnergyLabelEU",
+          "fields": [
+            "compliance.energyLabelEu.class",
+            "compliance.energyLabelEu.labelUrl",
+            "compliance.energyLabelEu.sheetUrl"
+          ],
+          "productTypes": [
+            "monitor",
+            "phone",
+            "tablet",
+            "tv"
+          ]
+        },
+        {
+          "id": "eu.gpsr.manufacturer",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "eu.gpsr",
+          "component": "ManufacturerInfo",
+          "fields": [
+            "compliance.manufacturer.name",
+            "compliance.manufacturer.postalAddress",
+            "compliance.manufacturer.email"
+          ]
+        },
+        {
+          "id": "eu.gpsr.responsible-person",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "eu.gpsr",
+          "component": "ManufacturerInfo",
+          "fields": [
+            "compliance.euResponsiblePerson.name",
+            "compliance.euResponsiblePerson.postalAddress",
+            "compliance.euResponsiblePerson.email"
+          ],
+          "when": {
+            "field": "compliance.manufacturer.country",
+            "op": "notIn",
+            "value": [
+              "AT",
+              "BE",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IT",
+              "LT",
+              "LU",
+              "LV",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        },
+        {
+          "id": "eu.gpsr.safety-warnings",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "eu.gpsr",
+          "component": "SafetyWarnings",
+          "fields": [
+            "compliance.safetyWarnings"
+          ]
+        },
+        {
+          "id": "eu.weee.take-back",
+          "category": "electronics",
+          "severity": "warn",
+          "legalRef": "eu.weee",
+          "component": "WeeeNotice",
+          "fields": [
+            "compliance.weee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "USA",
+      "countries": [
+        "US"
+      ],
+      "rules": [
+        {
+          "id": "us.energyguide.label",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "us.energyguide",
+          "component": "EnergyGuideUS",
+          "fields": [
+            "compliance.energyGuideUs"
+          ],
+          "productTypes": [
+            "tv"
+          ]
+        },
+        {
+          "id": "us.fcc.authorization",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "us.fcc",
+          "component": "FccInfo",
+          "fields": [
+            "compliance.fcc.type",
+            "compliance.fcc.value"
+          ],
+          "exceptProductTypes": [
+            "cable",
+            "headphones-wired"
+          ]
+        },
+        {
+          "id": "us.lithium-shipping.battery",
+          "category": "electronics",
+          "severity": "warn",
+          "legalRef": "us.lithium-shipping",
+          "component": "BatteryInfo",
+          "fields": [
+            "compliance.battery.chemistry",
+            "compliance.battery.wh"
+          ],
+          "productTypes": [
+            "earbuds",
+            "headphones",
+            "laptop",
+            "phone",
+            "power-bank",
+            "speaker",
+            "tablet"
+          ]
+        },
+        {
+          "id": "us.magnuson-moss.warranty",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "us.magnuson-moss",
+          "component": "WarrantyLink",
+          "fields": [
+            "compliance.warrantyUrl"
+          ]
+        },
+        {
+          "id": "us.prop65.assessment",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "us.prop65",
+          "component": "Prop65Warning",
+          "fields": [
+            "compliance.prop65.required"
+          ]
+        },
+        {
+          "id": "us.prop65.warning",
+          "category": "electronics",
+          "severity": "block",
+          "legalRef": "us.prop65",
+          "component": "Prop65Warning",
+          "fields": [
+            "compliance.prop65.chemicals",
+            "compliance.prop65.warningText"
+          ],
+          "when": {
+            "field": "compliance.prop65.required",
+            "op": "eq",
+            "value": true
+          }
+        }
+      ]
+    }
+  ]
+}

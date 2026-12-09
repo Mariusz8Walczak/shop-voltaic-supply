@@ -1,0 +1,1044 @@
+{
+  "lockVersion": 1,
+  "generatorVersion": "0.6.0",
+  "registryVersion": "2026.12.5",
+  "recommenderVersion": "0.1.0",
+  "manifestHash": "f3335b818737636fcbe3842146138540a93da98d61fd3b9deb767ced22a47b1e",
+  "adapter": {
+    "id": "shopify",
+    "version": "0.6.0"
+  },
+  "platform": "shopify",
+  "template": {
+    "id": "atelier",
+    "version": "0.1.0",
+    "preset": "circuit-spec"
+  },
+  "compliance": {
+    "profiles": [
+      {
+        "id": "eu",
+        "countries": [
+          "DE"
+        ]
+      },
+      {
+        "id": "us",
+        "countries": [
+          "US"
+        ]
+      }
+    ],
+    "categories": [
+      "all",
+      "electronics"
+    ]
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "af3a9ead617c260133dc3c1611c60b86bb912c7c1375f465aad069753dc982ed",
+      "owner": "generated"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "cf418e3fac386cce47a7bd859783edf0473cb7ba11addb01f1e9761c22126048",
+      "owner": "generated"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "f01d5ee6de0d52d8bcd26e702810584c36ef7ca563fc59844e9e268d9d26042c",
+      "owner": "generated"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "ad512fef2b67761078287e4e736b089d1c66963aa683794983931e64e0ee1ae6",
+      "owner": "generated"
+    },
+    {
+      "path": ".gitleaks.toml",
+      "sha256": "126bd9806a7a6e52d7c995066d32a63244b249730529dd282728541a848a99bc",
+      "owner": "generated"
+    },
+    {
+      "path": ".nvmrc",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "owner": "generated"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "sha256": "ab175323f071a2d326b12c3eadb0d13daa981c52211237f3c2877b152302b8e2",
+      "owner": "generated"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "95b5c582a32e2bf8e04a9e81e9a084b97b619d6f15de836c4313775db3054f21",
+      "owner": "generated"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ae6294255ba0cce9269e6f818440e82f383f2ff225a99b067957531f4e7ad3a4",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/.gitignore",
+      "sha256": "edd7a5ffb5aa88a3722a77eb546dadd963c73bbbad4023f0a5d2b1d0d218a12a",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/README.md",
+      "sha256": "61bc00678a01193296827eb2d51bf0a51f51ef9136c9f2955c0f77542a0db4ea",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/config/compatibility.json",
+      "sha256": "610cf9010ac9450ea404c4f552fe7eec9097f8c939ea97293b07ba4835fc153b",
+      "owner": "user"
+    },
+    {
+      "path": "backend/config/compliance.json",
+      "sha256": "bab3c06909515cf8704d7fb17b757d51ebd64f5b3872d7ebd61141997ff61484",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/config/product-mapping.json",
+      "sha256": "74137b5cdf6a947f2282d20a2d41e28f3be80f1e27f4cde4fbd8302948843a45",
+      "owner": "user"
+    },
+    {
+      "path": "backend/config/recommendations.json",
+      "sha256": "251b013643b0778aeb501c5a8a49a948f1f5c80746058f75e7b7678c277ed284",
+      "owner": "user"
+    },
+    {
+      "path": "backend/config/shipping.json",
+      "sha256": "d60380cc953fb610763360faeb053e22349b01d9fa0a094fb4426290cfd59360",
+      "owner": "user"
+    },
+    {
+      "path": "backend/config/store.json",
+      "sha256": "5009d3f1d2e5ca845e8e48b9ed90e1f63f449a05ce94d5935efc33c5e1039451",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/content/demo-compatibility.json",
+      "sha256": "b6124cbc44596656d222e3db38e0fc5005256933c74900b6c3742bda10a431ec",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/content/demo-orders.json",
+      "sha256": "acc39da16b28bf5dbfbf245f23bcb031e192347ceb4d84feb7caaa818e6b3082",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/data/README.md",
+      "sha256": "b348475ce418bf534219b4102afcf527998fad80abbc9ee515ef5901be38dcb9",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/importer/product-mapping.example.json",
+      "sha256": "74137b5cdf6a947f2282d20a2d41e28f3be80f1e27f4cde4fbd8302948843a45",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/importer/sample-products.csv",
+      "sha256": "5392de0cfad252657fc16191263de7ca00d84dceaf390df9a5153c8ecfc04b5f",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/package.json",
+      "sha256": "e2ad92604262725dcf6ee666300923616cea2bec054a31a22f347855cd0c8e8d",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/compute-also-bought.ts",
+      "sha256": "f46f248c020e93da0808ba4d835818eee6d4ae8663bf4cf6205fa07a2ff9b105",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/import-products.ts",
+      "sha256": "c05bed391452593a442c2b10d87572fc0f1752763de3cfc1101a6e7da1d35884",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/admin.ts",
+      "sha256": "477ba793db46ace0fb824085fc140e640de528b8bc6cceab846dfb69c9f1f9a3",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/co-purchase.ts",
+      "sha256": "4c050987e9d1852604801f6956d7bce0d5c98a24e51cc62ed1890b2e6a2e124b",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/compliance.ts",
+      "sha256": "1d4147ee3b3e5acb77138e8db1151429712e7e21b744c8070dfb9bffb8050bd7",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/config.ts",
+      "sha256": "795943602645b868d778443f08b8b049350e6bf816fa45e77493a5494636ea5c",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/csv.ts",
+      "sha256": "353888b85756763575d7b75c69d7580f9d8da6efd1a37cfadffc5cb6e152479a",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/env.ts",
+      "sha256": "abd9554ce657221daa8944612052a4a4c5cc03084874ba8bff4df423fe50737e",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/importer.ts",
+      "sha256": "ef38e538f74ce8ab5ce202fe8def64679b68805ccb5f23cef2855c76c389874d",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/metafields.ts",
+      "sha256": "08f992092a4cc86a538a3b9cfbb6953ccd60f531d78cd9893b94a773ebf13026",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/money.ts",
+      "sha256": "7264438f3fe2c8ebf03b46637f605355e1dc103b0a017c0ed74077ee723321cf",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/omnibus.ts",
+      "sha256": "f8bd4e8272b8d62e000658bd92780c69ec2d65164c4714c79947a5e4bd69d001",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/ops.ts",
+      "sha256": "5e0a12334b0c690836125a3ca9e278e652bd623cae6ba6a06e8e48993835f746",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/lib/products.ts",
+      "sha256": "d7fa69ce1e6cc3dbc786fdd40c74de66b7952d5b6177a8581f02158b568c091c",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/price-history.ts",
+      "sha256": "fec88d563028a8226d6ab18d63f541d79582a3aad663f394a0d754cb4eea8d86",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/provision.ts",
+      "sha256": "6f7fc7ce83470731910ebb85b835d55dae8540d103b46b46ca8801bb0b4d3d7f",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/seed-demo-orders.ts",
+      "sha256": "2baf8609e787e99e240c0f007fb2bf436c2834aa2100bd80033968e317305f21",
+      "owner": "generated"
+    },
+    {
+      "path": "backend/src/seed-demo.ts",
+      "sha256": "91decf8734698a1ca754645f9d41491f1cacf6ddb70e76d295251f77e64d4019",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/00-brief.md",
+      "sha256": "b8c5224bd409291c26b8d6a6cbcf8fc24214a2a698b4ea3023796e16d98e4c43",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/01-prd.md",
+      "sha256": "a61787c912e1eac32a41b681b97316577125e53c82a829cf087c6bf985305c7f",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/02-architecture.md",
+      "sha256": "40bd3f3bd8c6f9fa5df0317a7c84adc5e92aa147aa06f67660f8bdf3da2f211a",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/03-data-migration.md",
+      "sha256": "81e1b21c1024b364f7d63abda9f46221f511c5e3b960927e9218c0713e6030cc",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/04-content-plan.md",
+      "sha256": "aa03efd5fc8863d650bd851c5b46621bcf88ade5dc6d9b2f864b351168c7c8b5",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/05-launch-checklist.md",
+      "sha256": "48b85a261075b719a818bb65b8cb3050ab10bc222911fa2651b260efa4874df5",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/compliance/matrix.md",
+      "sha256": "2aecbfadf6bb75d24e28487cb7e34a097e09f72fec3652d76e780adc29df5627",
+      "owner": "generated"
+    },
+    {
+      "path": "docs/notes/README.md",
+      "sha256": "a97ecc034374196e5920594b8bcd8716b1467e2dd7b8795ecc77e6d2730e99fa",
+      "owner": "user"
+    },
+    {
+      "path": "ecomm.manifest.yaml",
+      "sha256": "b3becec7a9bc2dde8e94abdd081d891657eea263b269d392faa574cca9b89b3f",
+      "owner": "generated"
+    },
+    {
+      "path": "lighthouserc.json",
+      "sha256": "95676229f8820bfb5974cf7ddbad3b13cdbac0d17259dd54d1be57f34f4f9e2c",
+      "owner": "generated"
+    },
+    {
+      "path": "package.json",
+      "sha256": "1d2b1c4266a237aee71c90fa612349de4ebf29d6ed7ed3ac753535b3360960eb",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/README.md",
+      "sha256": "2496f3a5737025e51a9b6e5a2f93f411e47a770ba30183da7c396c9cab8160fb",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/package.json",
+      "sha256": "a014d9e911070910d0bf3dd57c6f79843e630c455aa84e4110b571b2763362b3",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/client.ts",
+      "sha256": "1edd393e708f6e751692ed0e252a62467bad61882d451cf785279288d401f154",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/index.ts",
+      "sha256": "ab75817fd4557f2872aef5bca6cabea843ec563f69ff12b1b41468e4dc0700f4",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/mapping.ts",
+      "sha256": "92ddb60df3e0b78d80baf3498ace98adf82196735008daf1e2dcd10a3890574a",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/metafields.ts",
+      "sha256": "c3b717cd8f05c904786fab9b447c4eae060f3dd7408e3c05d40c88e1ac359c48",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/queries.ts",
+      "sha256": "5ed26cd661ac8196bf907994b209b74799d311d54f60cbbc32e8749c503e6062",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/recommendations.ts",
+      "sha256": "35e8454d619f0380910160de885de6056a1ae56f685a022c49f190f899f009d7",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/src/storefront-api-types.ts",
+      "sha256": "41f6acfe3ff19e68701fdb1014eb4bd85af001cd9cc94f78988524fb82abc7ad",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/commerce-clients/shopify/tsconfig.json",
+      "sha256": "1f6917985b330f11ce525cfa41161151d839f4fb4ad66f3db1dca29e1955e281",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/package.json",
+      "sha256": "a47922cdf971a164013893950fabec5c425742f59d1d901d7d5049d33d15de0b",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/client.ts",
+      "sha256": "694768493f1824e67d941d6a086e8de99c08175c97a17ac3706fb1037844c749",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/index.ts",
+      "sha256": "133c4d8e1f5cf1ce1f8e714c5b9ff27edfe0ecdf6bd8bf50d6bade8a10113559",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixture-builder.ts",
+      "sha256": "ec53fd72fef1029b6c5d07195112789921546794dbcd16f7e13fe1851410c3f7",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-electronics-en.ts",
+      "sha256": "8f27f3c2b80423fd0383e3297ae20b76b52edbe4b9ec07137fdd1661f602da6d",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-electronics.ts",
+      "sha256": "dbb717868f4d670bdca2ff9b8a9574be65c5cfe7d8414267719f9d8341faf0d3",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-fashion.ts",
+      "sha256": "fae94c1feea9ad265508ec401fd864e9c1d12665db5aa7a97c915a156a74a7bc",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-furniture.ts",
+      "sha256": "d25c54954060a18ea895a2da18544ce71cfcd7a8007ff510c0f4f7362afad706",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-grocery-en.ts",
+      "sha256": "83f2a02e66e6d281c9387dc22c36c97da0bf9d98b79defeb5ed33533e216f836",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-grocery.ts",
+      "sha256": "5c82f053dd5c0e0bb527bcdd1920e9f2f8ca7c10ad7acb5a38940efedd71588e",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-herbal.ts",
+      "sha256": "9fd89f9b77d632966c8dc167f5fac6df136e10154e92e68d87654e68e535da90",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-jewellery-en.ts",
+      "sha256": "8362315d27963afaa9e19327fdce0878d2158a186e0950fab99501b1319aa823",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-jewellery.ts",
+      "sha256": "4fac37dcefb9d42738d703beee211f2f5e24ae60831613ccb8462263abfcaeb0",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-juice.ts",
+      "sha256": "6717b8ac024d0154588002ecb6fbddbad18a50a893d2f23d22d20c0e1ebc9688",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/fixtures-soda.ts",
+      "sha256": "adc2d4b51ea1ecb2c78e8e6c626f7b3340c5192f90921cc2f9abbedc93a83e76",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/index.ts",
+      "sha256": "61b7c7fed7fde55f0acfefa5630c9a339efdd670755be9bf6fa1ff80d31bfa00",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/mock-client.ts",
+      "sha256": "b4bc9a7ecc10d3269097a99ea0ded2f2e40e81ca5337a0bd3711747ebcd370e8",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/pickup-points.ts",
+      "sha256": "3e393736148cb56b9da678f379353532aad7e870f452a54c8b67f13c9bff7947",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/mock/placeholder.ts",
+      "sha256": "e445f132768f52c3e392f208f5645d8f019a0f28c3710f7d91d2c871e2891bdd",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/money.ts",
+      "sha256": "5943baf038ca8361efffb6dcb7095da406b70702b7fbff174bfcfb06bc374c9a",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/recommendations.ts",
+      "sha256": "cb553a5e8c4b23e5e073fb2803a40d9f9064dabd1f7d3b3f1de0303ee6b52b46",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/src/types.ts",
+      "sha256": "47448dd634ac4dac6f5d767ea1ad4bab810b0a047f83ab6d8716953941fd148d",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/storefront-kit/tsconfig.json",
+      "sha256": "a2c9d111afbf0904ad59fa3f6c16196292e37c146fa3b73cd70affd8ef01ce21",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/package.json",
+      "sha256": "5ad6a9917648bdb9eeefc0f050926b859754e576239b52c89133e65b42266320",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Badges.module.css",
+      "sha256": "98d4940f5f0a3c7810101a0157717e6d979e0022d99bc7426957396aa833e793",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Badges.tsx",
+      "sha256": "6a4f2f595d8a49a932ba5eed4b7d7ca8f19873cc2e13a82495bc394ab5aa8919",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Breadcrumbs.module.css",
+      "sha256": "5261e86fca323f750529c25edf6cd40ce0631245ffae1148005d0c0f5285d09f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Breadcrumbs.tsx",
+      "sha256": "6ef663e915994ef75806859293fd80b8381e508269ee6366310f51294010893a",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/CartAnnouncer.tsx",
+      "sha256": "23dff63133795ee93c3e4a558a0329f8a972b32bf54864fe008fa9cdb0b69d28",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/CartDrawer.module.css",
+      "sha256": "095faf81777e6b42f394c7b2e5b026936f3352a109e58ddd19dc39f505b2362f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/CartDrawer.tsx",
+      "sha256": "59b803052ad64811ec7d25ea006cc4f048aa76b14392fc7836d295637d30bc6a",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Compliance.module.css",
+      "sha256": "92a6c61bae09e0b3198b18affafaf55045fd613e7d4b594de65ca702decc24f9",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Compliance.tsx",
+      "sha256": "92127f424cee1dff786f0e171502c348555b25ac11c3254cf04ea00cefe25b1d",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ConsentBanner.module.css",
+      "sha256": "7f22f06bf2a5ac231691433a554054d7d4172c3c9a57fbe0db8d63b59ceb4f7c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ConsentBanner.tsx",
+      "sha256": "77b8a073919cc298c82eab10d748be43413a86e1cca316ca4f8edb5fe1683f3e",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Footer.module.css",
+      "sha256": "0632b72d49270d70b9871078cc03047028d60c563dc2017a14163f73c78aab0f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Footer.tsx",
+      "sha256": "4c6f6f8924c38e59f398931ad3418b4943fb46f25e3194734d0f7b4ba120b906",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Header.module.css",
+      "sha256": "0db904eeb5438d686b51411f09791ec6145e6616a991fb1e28fc00116e3b2e28",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Header.tsx",
+      "sha256": "8a616315448d67d3a28940cf230e91dfbfe31ccf579044b10bd30c1fda2ad791",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Icon.tsx",
+      "sha256": "884b28c1474a8e5b1427a8b203b9e9530ee8f54d237819dffee3cbff702f4554",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Listing.module.css",
+      "sha256": "0d4a61ebeb72f99fa7e239bca9d3303d0c69a5beeca726375f9778cf1c611306",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Listing.tsx",
+      "sha256": "12d2365a39a1c7afce616a0c4edc2e547fb8369a6ed33d61f8d50e592cbc91cf",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/PickupPointPicker.module.css",
+      "sha256": "1d4ba27310ff89b691e98111e2b0b67a1a8eea04489bc048b1595901621bd647",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/PickupPointPicker.tsx",
+      "sha256": "e8de38628abf3a572360b77f946601d01832db10ef8fad26bad2a1baa6fbbf19",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Price.module.css",
+      "sha256": "412f5b266c9cf987265b4625e2cbbbb0925cc9ad2780904cf0c71bd0982d9f55",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Price.tsx",
+      "sha256": "94ca0aac0035d819b8f3e8426f7a9cd96ac6342b1a287bb8756f423b743bc560",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ProductCard.module.css",
+      "sha256": "4541bc44029a4cc91575a4c5bf23ffd4f3e9fbe5cdcd9d9b88c09b1ab5e28522",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ProductCard.tsx",
+      "sha256": "7aa1a1679a2da35e06b7a5ba93d0965388695e94ba3c3407423ee570f397a4d5",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ProductDetail.module.css",
+      "sha256": "0af7a3df985becd97cea7aea95e85f949dc7cc6768e16aded3056c62e227624b",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ProductDetail.tsx",
+      "sha256": "8d753dcbd2528deba003a6ef5a5cb0c8e15aba69fcf8b0408c8f8781f8b27b3e",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Rating.module.css",
+      "sha256": "43fccef2f4f106947710805ad5653a28a5d1ed5e968ab00ed41f5bfe56e7924a",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Rating.tsx",
+      "sha256": "d7ca62d7263c777bcd309f6b7a6a7f6d288ad4544fc828c3a81ba6baa7b93705",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Recommendations.module.css",
+      "sha256": "24c0c6d036774d1c2bcaaeaae2c13c4ee932a5cd4fcfe33f5bbdda1b03a6edae",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/Recommendations.tsx",
+      "sha256": "d5b4aabd78a02bb9b548f21773ccb0cc2219f41a8697f2629a03c96a153d716d",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/compliance-messages.ts",
+      "sha256": "e69bf4dc9eed0548f3c2cf5f7d16c4b7f282e4c07f6e56f1c34da3d1f701100d",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/ui.module.css",
+      "sha256": "7d37cea5ebc1d03cfde60734049972a0f1dcb591622704bcb93068b97780b3ec",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/components/useDialog.ts",
+      "sha256": "09dd232c1186c120c7cf7ccf7e206d18e5a2ae08aae68993da9916201d726b6f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/context/StorefrontContext.tsx",
+      "sha256": "5956ddb2f853f6f34afe4b5188a8c59d4d01310ccf3fbe89d762ae289c130db2",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/css.d.ts",
+      "sha256": "00a558ca41e878c67239d4026b1d53eca70a77ab92c0cc5c5240b4fea185e4d4",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/i18n/en.ts",
+      "sha256": "33db2c6f7ca76cef2920c502680f236fc9c0b86034631d8f60445d26fcfa64dd",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/i18n/index.ts",
+      "sha256": "a3dea31b324ae0361c00669a39fb340d407ccabc0eecbcd0adc8560117fe6dae",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/i18n/pl.ts",
+      "sha256": "44ebd993e14f358ec3996fb100e7717aa106d30e6fd0a44281e49d738fa7403c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/index.ts",
+      "sha256": "919801fbd8f6332488079863fdf6bc84d4b8479271826128ee369972c080fc75",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/pages/AccessibilityPage.tsx",
+      "sha256": "8da4f9e8b40a1edae0d45e2c2aa42f43370352affc8e931a53be1a0b34bc3884",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/pages/Pages.module.css",
+      "sha256": "303c9034317f759cff6523ebb38e61a37a1fa751eef9e6d3215b1a448e72458c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/pages/Pages.tsx",
+      "sha256": "943f0950b7514946dfd0b0cbd55028fdc30ed3eaaf133b1640e19724b99784ad",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/circuit-spec/home.en.json",
+      "sha256": "b571a693f7b020c62ac756fda25d338fa43e6e7c3b9d225ad4cbbdf3c24b2060",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/circuit-spec/home.json",
+      "sha256": "726b2c98e54f9fab897f0a269f4f38928c33a0d8d6296285dd330574ec6a2eae",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/circuit-spec/preset.ts",
+      "sha256": "6f72d37013c0d990188de6202a9ba4d94e72fdd6b639d182ef38dee7ae1674ae",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/circuit-spec/tokens.css",
+      "sha256": "8042de2baf32f0213f9128da518cdc13e9063ee9e7935aacfa696bc602a1b7cf",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/harvest-fresh/home.en.json",
+      "sha256": "fe05695dbaeb13d40e43409c04df86b0e5a22a2cfc0f2a21882c8274d0beea92",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/harvest-fresh/home.json",
+      "sha256": "1a29b646ed5a175e3ad42636d9a463f57f0fb760035678a9289c72d5cab7fd5c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/harvest-fresh/preset.ts",
+      "sha256": "463f7c3fee42b6574b40e07dba657f0c51e9a09149dadf7b0cfb3e9dc40a1738",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/harvest-fresh/tokens.css",
+      "sha256": "fbf2cf75b79a82ab00b9f68f775784ad52403992c863751e54dac23ee422827b",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/hearth-classic/home.json",
+      "sha256": "e85e82a7c4dd424c3abd23ad0482c86c343ae20bcf7311e80b4568c64d28ba1c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/hearth-classic/preset.ts",
+      "sha256": "b47356341d62d2a0ff9b96cc3fff3d773010ce7b1f1fe30afa98f60a7c423c55",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/hearth-classic/tokens.css",
+      "sha256": "500709567eda334374470fdcea2cdcb27cb7f93a3c53260146741ad16ed81cba",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/index.ts",
+      "sha256": "72f329e9eed526521dcea2c8dc2134d8c1713fcd56458b81b1eae9e2d2964e32",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/lumen-editorial/home.en.json",
+      "sha256": "f0e1c53aa4ca6ebd27ecc2e29dce96810e6191b1af1e98df1ed211564f177432",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/lumen-editorial/home.json",
+      "sha256": "12f1b856e9da511654392c6fe10cc2122c367263a92579aa83af8ed9a76e3482",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/lumen-editorial/preset.ts",
+      "sha256": "1a63cf74bb6d052378286050627b0d8dc9d076717049db6558d00fef1c297631",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/lumen-editorial/tokens.css",
+      "sha256": "a518d626397c61813049748d7e21f16b3804a897511ade1c3d085af705b961ff",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-juice/home.json",
+      "sha256": "713aff77237cf08cc8f11dd0aedc291712d1efb270ca46a3cedcec1a9cbad877",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-juice/preset.ts",
+      "sha256": "95ddf0676224ae4bbe7ebc28d10ad367a9763ac03e7852089bcef25f2e7ed00f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-juice/tokens.css",
+      "sha256": "aaea104e540847ad0acf6ff002773c79fe40dbcae4f324e863c4b1a8860c49ab",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-soda/home.json",
+      "sha256": "aa189c6c7d9ec8e0af26e40b742a98cc8a8560a25bf3eedadafcfaa7e54649ed",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-soda/preset.ts",
+      "sha256": "567539c79e4821180b66130d2ffc148984da617fd5eb36dcdf74b0ee9c2584d7",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/press-soda/tokens.css",
+      "sha256": "96acf887fb7c83e6b1f3603740eeb9e7e59f4fb45c4e6b8dfa7e6243d283275f",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/remedy-herbal/home.json",
+      "sha256": "9f53b7331fbdd29d848d43df9a7da42e54910aa54e26742d0d7bcbd7429cd923",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/remedy-herbal/preset.ts",
+      "sha256": "b0f103ae5b65a09b51d63ed7194bdb54e52a7434576f570f1f35faa85db96bbc",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/remedy-herbal/tokens.css",
+      "sha256": "a83e1e38770027eea31dd84e2997b793ae573d8cbaec89cc87dda272d5ce62b3",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/thread-campaign/home.json",
+      "sha256": "25e16535399fb9e06caf5164135225dedd16230ae8d09728217e3d4c53b52fcf",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/thread-campaign/preset.ts",
+      "sha256": "82d63d3b8c0eb6678ad46cc0ebc50cc4e9afef18e28a15435afd6a825dd5c97c",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/thread-campaign/tokens.css",
+      "sha256": "1d0a6958a0339a0d0f46225d23412fc9e24cdd76a8878e4bf5f7a46dd5600a23",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/presets/types.ts",
+      "sha256": "418bf463ec175d1c090bcbf1a3d1ab2592e6555b9e951c91e4fcc1e4fef887f7",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/routing/paths.ts",
+      "sha256": "da8c8b169d712b391ef99cd6e890c616a7269b5aa7f7623e749ca883cb66d190",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/sections/Sections.module.css",
+      "sha256": "5d276d5cc4c61d7d5eec48606c157b9359bc8eeac99f2db95993078be10732b5",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/sections/Sections.tsx",
+      "sha256": "ad6557ab9a9d668d7a3a266212b7f13052d33100090e27f6bcb79a1f6b33a692",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/sections/resolveHome.ts",
+      "sha256": "664c88f6fc0ab0898942b226c954d09782c8b7cadbe87f3e1ae2d8e09d445680",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/sections/types.ts",
+      "sha256": "4b3cdd092314f5c9cec1621297719193c588fe6d414aa8e455848820fff99ae5",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/src/tokens/base.css",
+      "sha256": "d057cefe2e541755eb7f9cc61e4051f28396e8ba90ef9062f8c844b64448ec17",
+      "owner": "generated"
+    },
+    {
+      "path": "packages/template-atelier/tsconfig.json",
+      "sha256": "a2c9d111afbf0904ad59fa3f6c16196292e37c146fa3b73cd70affd8ef01ce21",
+      "owner": "generated"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "891dffaad3583305b33ab30a40f7c464a23ff092a5cb0251724f09e4d755e254",
+      "owner": "generated"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "7205d153223f41fcd612e22e5843fddd48d5cf151f89c19f08cfdb72f97a6ffa",
+      "owner": "generated"
+    },
+    {
+      "path": "scripts/verify-lock.mjs",
+      "sha256": "22049018fc27207bd3924667cf0996eb6e87d204dd32edab588be258ea4ddb35",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/brand-tokens.css",
+      "sha256": "7c2896cc695a5210857ad6856039043fa3012db64d865f1caa2a9311389a0667",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/commerce.server.ts",
+      "sha256": "26f65196b634acd40eddc5f2d603e9d0e3b075ab1612e41406982ae698d606bc",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/compliance.config.ts",
+      "sha256": "ebc1ba9666638b0bfb59cd303bf60377ce7acc9fdf8b8305a386dde8037763e6",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/i18n.ts",
+      "sha256": "0b9c227155160449d3b662a0317b318d4220dc8f2e9c669cad51decb944e355b",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/listing.ts",
+      "sha256": "8a743b0462f4240e704c321e9324b3986187adf3feb247b8517f320525a1a224",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/paths.ts",
+      "sha256": "eeadbdf9fd59a9ed41ac5dbf47b7bb31396af1ec75e042c0952db19893e44a5d",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/preset-styles.ts",
+      "sha256": "e3bd93793ac03913a1e23487ba5df9741296353747703fcf7a0624e56b594d5e",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/recommendations.server.ts",
+      "sha256": "6642589001d657f3ad1a3748b59e4198fa0524aaa2a34b2a82ff53c2ab0f8fd1",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/lib/shop.config.ts",
+      "sha256": "43fe990a9b071d9271ce60b6c62572f6fbec6829d8e8e634dedacfb7b6dca600",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/overrides/components.ts",
+      "sha256": "112a206004542b35a77abb2e666b93a518cca089034477aa53089cec508041e3",
+      "owner": "user"
+    },
+    {
+      "path": "storefront/app/root.tsx",
+      "sha256": "fc90a82e705cd209b74503815d9d7be0132e96f3f60398eeba25b6c662b12705",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes.ts",
+      "sha256": "7a7ad57ae1ef16a7a7fe1c331665b20bf5f9668859d1a00b5aa02f206d1883df",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/api.cart.ts",
+      "sha256": "34230a4dff148b37d81b676bfd926c1f4d700954cd2b2c48d6ab25d0c0358daa",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/api.pickup-points.ts",
+      "sha256": "05cdc213646b9df3aef567ddcb4acf60b48c5065c7e1ada03389ed1b071b89af",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/cart.tsx",
+      "sha256": "fe7fa73d773227717e90d6efa6a2eaf810219ac285a7a8386c8efac22aecf018",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/category.tsx",
+      "sha256": "efdc026e2be4c25f3608689994c201bb52ac9f2faf6391561aaad0a29bea64b7",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/checkout.tsx",
+      "sha256": "958cb1bf9908fe330c86c0e629cb6d9718cf399edc90213e6edf391299aeb5b4",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/home.tsx",
+      "sha256": "2cace32e9d4b318443191ee4fea28e059c9fbcaede9b7e7d34101222f441479c",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/not-found.tsx",
+      "sha256": "b0dc5c58db2a711a23ba6920ee351aac8b969c2f523c072f54e55a631e624b74",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/page.tsx",
+      "sha256": "c37ebd5b89beac5fe6211030372b20411e82eca9670d72cec7beba04d63f2c85",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/post.tsx",
+      "sha256": "f9fd7497f7180751077c203f6298b92490ad0e5e580f6400fcf99c11b6501ace",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/product.tsx",
+      "sha256": "540cf629cbc156a8a671679feae6e75d001e4956f66176f29a196016124a2c85",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/app/routes/thanks.tsx",
+      "sha256": "427a5e9576f4edcd36ef4af8580fa07cfd168cd4555a7f42e3372f1bb5ba1269",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/package.json",
+      "sha256": "af49330ad1b33599fdf0bb97f497cd689f069db9d67febb18439a5ba352124d6",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/playwright.config.ts",
+      "sha256": "716f62a2e9dcc616eb644546bd1370504ed5e9c65b45ce1dfeb63d20b86b264a",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/react-router.config.ts",
+      "sha256": "2ad1e8553e04b44809d60bd9c035ea6a0af162a3438d3192af4e4ad129395fe4",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tests/e2e/a11y.spec.ts",
+      "sha256": "56d7357219b5f90fa11434e0e1dd2b0f57e0f1df00be56ea70b6093034cc3715",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tests/e2e/helpers.ts",
+      "sha256": "0b3a88ed28d0f5cb4b34203f72f0e906e101d7a7ec49b8280b348b06d0b61892",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tests/e2e/keyboard.spec.ts",
+      "sha256": "02feb94cd268e9cc2df674d895b2b8b58cef5415d21722885b29f62d43253dc9",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tests/e2e/layout.spec.ts",
+      "sha256": "58907cc271a02b578b2dae9620667339c24ea866de81686ed3d931cb8de222db",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tsconfig.json",
+      "sha256": "6851c8c8ad3f2a5b58d16bc8d2022ede94a8baf4947b421f4626c407dbec4aa1",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/vite.config.ts",
+      "sha256": "3c7ece92c9ec9c98f654223ad297a3293e1a4f8d3798f3654fcb13d630e37d69",
+      "owner": "generated"
+    },
+    {
+      "path": "taskplan.json",
+      "sha256": "2be56f8c7d3662cc0852fd949fd13cc8c6bbaa71c70150451e910ad2e0b0ee60",
+      "owner": "generated"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "sha256": "0d2800706808d66b82ebedd27ab8b753f35a1a80fdb0f6dd164382bc1459f271",
+      "owner": "generated"
+    }
+  ]
+}

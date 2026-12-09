@@ -1,0 +1,10 @@
+# User-owned (not in ecomm.lock.json). Keeps secrets and local build output out of the image.
+**/node_modules
+**/build
+**/.react-router
+.env
+.env.*
+!.env.example
+.git
+docs/reports
+*.log
