@@ -1,0 +1,70 @@
+{
+  "base": "https://localhost:8643",
+  "date": "2026-12-10T07:49:55.297Z",
+  "results": [
+    {
+      "mode": "mouse",
+      "viewport": 375,
+      "pass": true,
+      "steps": [
+        "home: Voltaic Supply",
+        "consent banner dismissed",
+        "category: https://localhost:8643/collections/headphones",
+        "filters drawer opened",
+        "filter applied: /collections/headphones?anc=yes -> 2 products",
+        "filters drawer closed",
+        "product: /products/arcwave-quiet-700-anc-headphones h1=\"Arcwave Quiet 700 ANC Headphones\"",
+        "added: header shows \"Cart ( 1 )\"",
+        "cart page: has line item - Cart Arcwave Quiet 700 ANC Headphones Graphite − + $249.00 Remove You've got free shipping Discount code Apply Subtotal $249.00 Total $249.00 Check out You may "
+      ],
+      "errors": []
+    },
+    {
+      "mode": "keyboard",
+      "viewport": 375,
+      "pass": true,
+      "steps": [
+        "home: Voltaic Supply",
+        "consent banner dismissed",
+        "category: https://localhost:8643/collections/headphones",
+        "filters drawer opened",
+        "filter applied: /collections/headphones?anc=yes -> 2 products",
+        "filters drawer closed",
+        "product: /products/arcwave-quiet-700-anc-headphones h1=\"Arcwave Quiet 700 ANC Headphones\"",
+        "added: header shows \"Cart ( 1 )\"",
+        "cart page: has line item - Cart Arcwave Quiet 700 ANC Headphones Graphite − + $249.00 Remove You've got free shipping Discount code Apply Subtotal $249.00 Total $249.00 Check out You may "
+      ],
+      "errors": []
+    },
+    {
+      "mode": "mouse",
+      "viewport": 1280,
+      "pass": true,
+      "steps": [
+        "home: Voltaic Supply",
+        "consent banner dismissed",
+        "category: https://localhost:8643/collections/headphones",
+        "filter applied: /collections/headphones?anc=yes -> 2 products",
+        "product: /products/arcwave-quiet-700-anc-headphones h1=\"Arcwave Quiet 700 ANC Headphones\"",
+        "added: header shows \"Cart ( 1 )\"",
+        "cart page: has line item - Cart Arcwave Quiet 700 ANC Headphones Graphite − + $249.00 Remove You've got free shipping Discount code Apply Subtotal $249.00 Total $249.00 Check out You may "
+      ],
+      "errors": []
+    },
+    {
+      "mode": "keyboard",
+      "viewport": 1280,
+      "pass": true,
+      "steps": [
+        "home: Voltaic Supply",
+        "consent banner dismissed",
+        "category: https://localhost:8643/collections/headphones",
+        "filter applied: /collections/headphones?anc=yes -> 2 products",
+        "product: /products/arcwave-quiet-700-anc-headphones h1=\"Arcwave Quiet 700 ANC Headphones\"",
+        "added: header shows \"Cart ( 1 )\"",
+        "cart page: has line item - Cart Arcwave Quiet 700 ANC Headphones Graphite − + $249.00 Remove You've got free shipping Discount code Apply Subtotal $249.00 Total $249.00 Check out You may "
+      ],
+      "errors": []
+    }
+  ]
+}

@@ -8,11 +8,24 @@
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		X-Frame-Options "DENY"
+		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+		Cross-Origin-Opener-Policy "same-origin"
+		# Everything from this origin; product images may also come from the Shopify CDN (live mode).
+		# script-src needs 'unsafe-inline' for React Router's SSR hydration scripts and the consent banner's inline
+		# snippet. A per-request nonce set by the storefront is the planned replacement (factory change).
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.shopify.com; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
 		-Server
 	}
 
 	@assets path /assets/*
 	header @assets Cache-Control "public, max-age=31536000, immutable"
 
-	reverse_proxy storefront:3000
+	reverse_proxy storefront:3000 {
+		# TLS ends here and Caddy talks to the storefront over plain HTTP, so react-router-serve builds request.url as
+		# http://<host>. React Router's action CSRF check compares that origin with the browser's Origin header
+		# (https://<host>) and rejects every form action (cart add/update/remove -> 400). This site only serves HTTPS,
+		# so the scheme is rewritten for the upstream; the host still has to match, so cross-site requests are still
+		# rejected. Proper fix (trust X-Forwarded-Proto in the server entry) is a factory change.
+		header_up Origin ^https:// http://
+	}
 }
