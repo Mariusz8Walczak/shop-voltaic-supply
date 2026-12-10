@@ -1,12 +1,12 @@
 {
   "lockVersion": 1,
-  "generatorVersion": "0.6.0",
+  "generatorVersion": "0.7.0",
   "registryVersion": "2026.12.5",
   "recommenderVersion": "0.1.0",
-  "manifestHash": "f3335b818737636fcbe3842146138540a93da98d61fd3b9deb767ced22a47b1e",
+  "manifestHash": "2aa834be75db12d44afe0a3884bbadffd99cb5cdefa9562011def52736aa3800",
   "adapter": {
     "id": "shopify",
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "platform": "shopify",
   "template": {
@@ -36,8 +36,13 @@
   },
   "files": [
     {
+      "path": ".dockerignore",
+      "sha256": "1815dee5174cbf5367c3753894e456d68e8fc7815d076b2c33b8b9b65a29505b",
+      "owner": "user"
+    },
+    {
       "path": ".env.example",
-      "sha256": "af3a9ead617c260133dc3c1611c60b86bb912c7c1375f465aad069753dc982ed",
+      "sha256": "a2f9cfc1b522370c8945f70806988b3d79b3002afda54d58241acf3a8c9c7d59",
       "owner": "generated"
     },
     {
@@ -47,7 +52,7 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "f01d5ee6de0d52d8bcd26e702810584c36ef7ca563fc59844e9e268d9d26042c",
+      "sha256": "db19d0d088c7277629c87bb3ce87d9b326da921d9864b023ce704dc017bb83d1",
       "owner": "generated"
     },
     {
@@ -57,7 +62,7 @@
     },
     {
       "path": ".gitleaks.toml",
-      "sha256": "126bd9806a7a6e52d7c995066d32a63244b249730529dd282728541a848a99bc",
+      "sha256": "19b75b77dbad8e6b0e886c37f5c7ad41e2052d6563404875413dcbfe5a034212",
       "owner": "generated"
     },
     {
@@ -67,17 +72,27 @@
     },
     {
       "path": ".pre-commit-config.yaml",
-      "sha256": "ab175323f071a2d326b12c3eadb0d13daa981c52211237f3c2877b152302b8e2",
+      "sha256": "a998d0bac8bcbbc84155f79610b64e378882e66a83edc9e867c06ef9c5a165fd",
       "owner": "generated"
     },
     {
       "path": "CLAUDE.md",
-      "sha256": "95b5c582a32e2bf8e04a9e81e9a084b97b619d6f15de836c4313775db3054f21",
+      "sha256": "2f6d2eb1e4a2e73bf983c273835bc37417c53770315e7aa6dc2016d8036b445b",
       "owner": "generated"
     },
     {
+      "path": "Dockerfile",
+      "sha256": "b73be2d04a4789e0cc58bc09784c4c84b93d4118138b7446b3310787f8b116a0",
+      "owner": "user"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "256a4910be5995fd5c40e3932fe273f42575db563c807220e1f0ecbae3302798",
+      "owner": "user"
+    },
+    {
       "path": "README.md",
-      "sha256": "ae6294255ba0cce9269e6f818440e82f383f2ff225a99b067957531f4e7ad3a4",
+      "sha256": "3a398301d9fb657d208f500645abfed16a9d10b25d859504a9cf62924738f47e",
       "owner": "generated"
     },
     {
@@ -241,39 +256,54 @@
       "owner": "generated"
     },
     {
+      "path": "deploy/Caddyfile",
+      "sha256": "a94a2e948597ec340a5acdd44cb1a9a5dc604b14a7e76224a88e14f3cb26e23b",
+      "owner": "user"
+    },
+    {
+      "path": "deploy/docker-compose.yml",
+      "sha256": "db15c028bbd3fbb10f75c35177cfe5482bd1d24ca8b229ccca50abda09c86543",
+      "owner": "user"
+    },
+    {
       "path": "docs/00-brief.md",
-      "sha256": "b8c5224bd409291c26b8d6a6cbcf8fc24214a2a698b4ea3023796e16d98e4c43",
+      "sha256": "f58e49bb73a94153f94b2b883057fc868ee3a5ee738ddba7789d806cd93a8f74",
       "owner": "generated"
     },
     {
       "path": "docs/01-prd.md",
-      "sha256": "a61787c912e1eac32a41b681b97316577125e53c82a829cf087c6bf985305c7f",
+      "sha256": "f045062d8950aa0eec67104f028b8effdd2cf26b2b59b3ecc9b9d5d0c4723049",
       "owner": "generated"
     },
     {
       "path": "docs/02-architecture.md",
-      "sha256": "40bd3f3bd8c6f9fa5df0317a7c84adc5e92aa147aa06f67660f8bdf3da2f211a",
+      "sha256": "2f4df08a20f19734782c1150fc906390ffa57142aece5344889e72848cf53785",
       "owner": "generated"
     },
     {
       "path": "docs/03-data-migration.md",
-      "sha256": "81e1b21c1024b364f7d63abda9f46221f511c5e3b960927e9218c0713e6030cc",
+      "sha256": "4b6f309ac71deb5f928947ec94c3778fb68b85723ffcb6888559183852e33d86",
       "owner": "generated"
     },
     {
       "path": "docs/04-content-plan.md",
-      "sha256": "aa03efd5fc8863d650bd851c5b46621bcf88ade5dc6d9b2f864b351168c7c8b5",
+      "sha256": "6ee16896b6c1ccd2bfdc4669c172f70a6a00491e75c3681bc5d83335422d5925",
       "owner": "generated"
     },
     {
       "path": "docs/05-launch-checklist.md",
-      "sha256": "48b85a261075b719a818bb65b8cb3050ab10bc222911fa2651b260efa4874df5",
+      "sha256": "85dff12d908f1c13b442253933263db9f922811a0d70574695d8edd35d5c4847",
       "owner": "generated"
     },
     {
       "path": "docs/compliance/matrix.md",
-      "sha256": "2aecbfadf6bb75d24e28487cb7e34a097e09f72fec3652d76e780adc29df5627",
+      "sha256": "3be77152ec040d226cf01397524c6d6e808f0909a96bf3b5f26da84cca609b26",
       "owner": "generated"
+    },
+    {
+      "path": "docs/deploy.md",
+      "sha256": "d04fe41d09686ea345c12da4dcc2ae8a8b8f07e2e246b86e2bf1436e69cce531",
+      "owner": "user"
     },
     {
       "path": "docs/notes/README.md",
@@ -282,7 +312,7 @@
     },
     {
       "path": "ecomm.manifest.yaml",
-      "sha256": "b3becec7a9bc2dde8e94abdd081d891657eea263b269d392faa574cca9b89b3f",
+      "sha256": "f4b3d325adb9976165743af4370ea680b3e559f688c0eaf7667db4b92ec1ee46",
       "owner": "generated"
     },
     {
@@ -512,12 +542,12 @@
     },
     {
       "path": "packages/template-atelier/src/components/ConsentBanner.module.css",
-      "sha256": "7f22f06bf2a5ac231691433a554054d7d4172c3c9a57fbe0db8d63b59ceb4f7c",
+      "sha256": "801c627d744b503819bb5e6d15a0b8da872c817771055c348d5e4a4b33fe5cfd",
       "owner": "generated"
     },
     {
       "path": "packages/template-atelier/src/components/ConsentBanner.tsx",
-      "sha256": "77b8a073919cc298c82eab10d748be43413a86e1cca316ca4f8edb5fe1683f3e",
+      "sha256": "7405de502a713437903811c99a52053a1e0508fea3bbeb6a6181bccf5f67c86e",
       "owner": "generated"
     },
     {
@@ -587,7 +617,7 @@
     },
     {
       "path": "packages/template-atelier/src/components/ProductDetail.module.css",
-      "sha256": "0af7a3df985becd97cea7aea95e85f949dc7cc6768e16aded3056c62e227624b",
+      "sha256": "7ca7a61fc36e5cfa83a915d344a6ad23e121d14d952214a632c47384df2290af",
       "owner": "generated"
     },
     {
@@ -667,12 +697,12 @@
     },
     {
       "path": "packages/template-atelier/src/pages/Pages.module.css",
-      "sha256": "303c9034317f759cff6523ebb38e61a37a1fa751eef9e6d3215b1a448e72458c",
+      "sha256": "2d5400f97a0c339ccdc5f52daec0e858462274548f697b6858cb9fafffcba499",
       "owner": "generated"
     },
     {
       "path": "packages/template-atelier/src/pages/Pages.tsx",
-      "sha256": "943f0950b7514946dfd0b0cbd55028fdc30ed3eaaf133b1640e19724b99784ad",
+      "sha256": "e08b6285317fc512895d541b41e8a103f416acd8886b74f49ba3c61f253fb456",
       "owner": "generated"
     },
     {
@@ -827,7 +857,7 @@
     },
     {
       "path": "packages/template-atelier/src/sections/Sections.module.css",
-      "sha256": "5d276d5cc4c61d7d5eec48606c157b9359bc8eeac99f2db95993078be10732b5",
+      "sha256": "0b0142d48dac6337defd7e01b75d0812f795e4a3a869efbf735200334e76252c",
       "owner": "generated"
     },
     {
@@ -862,7 +892,7 @@
     },
     {
       "path": "pnpm-workspace.yaml",
-      "sha256": "7205d153223f41fcd612e22e5843fddd48d5cf151f89c19f08cfdb72f97a6ffa",
+      "sha256": "b45d5d0612160e52735b2054fa8e6ef066bc0a61eb452a194f07960c05746f89",
       "owner": "generated"
     },
     {
@@ -872,7 +902,7 @@
     },
     {
       "path": "storefront/app/brand-tokens.css",
-      "sha256": "7c2896cc695a5210857ad6856039043fa3012db64d865f1caa2a9311389a0667",
+      "sha256": "96a107436819f818ffa5d51429a9dd481fbce357d4f70500156ab4982e4f03eb",
       "owner": "generated"
     },
     {
@@ -882,7 +912,7 @@
     },
     {
       "path": "storefront/app/lib/compliance.config.ts",
-      "sha256": "ebc1ba9666638b0bfb59cd303bf60377ce7acc9fdf8b8305a386dde8037763e6",
+      "sha256": "5af31d064a94121e59e3670f94e4f0ac1f57acf76d7e5149cb17e299d2628dab",
       "owner": "generated"
     },
     {
@@ -902,7 +932,7 @@
     },
     {
       "path": "storefront/app/lib/preset-styles.ts",
-      "sha256": "e3bd93793ac03913a1e23487ba5df9741296353747703fcf7a0624e56b594d5e",
+      "sha256": "13cd68adb4d27dbc72d1d52a0f084cc4b17acf1b4f1a4b8c26e3df9971972a6e",
       "owner": "generated"
     },
     {
@@ -912,7 +942,7 @@
     },
     {
       "path": "storefront/app/lib/shop.config.ts",
-      "sha256": "43fe990a9b071d9271ce60b6c62572f6fbec6829d8e8e634dedacfb7b6dca600",
+      "sha256": "e666ac01e2f14fb4fcbc39bc267539521f9179f6d90d29e49d35e48fd638c382",
       "owner": "generated"
     },
     {
@@ -987,7 +1017,7 @@
     },
     {
       "path": "storefront/package.json",
-      "sha256": "af49330ad1b33599fdf0bb97f497cd689f069db9d67febb18439a5ba352124d6",
+      "sha256": "985fd37a051434aaecc2572b761ae69ce3f2e768b7b68a8e4b3899d9e5e9eaf0",
       "owner": "generated"
     },
     {
@@ -998,6 +1028,11 @@
     {
       "path": "storefront/react-router.config.ts",
       "sha256": "2ad1e8553e04b44809d60bd9c035ea6a0af162a3438d3192af4e4ad129395fe4",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/server.mjs",
+      "sha256": "e20df64514f442850eaee37a681eb2928647aec92955e385f33529fceaef28de",
       "owner": "generated"
     },
     {
@@ -1017,7 +1052,12 @@
     },
     {
       "path": "storefront/tests/e2e/layout.spec.ts",
-      "sha256": "58907cc271a02b578b2dae9620667339c24ea866de81686ed3d931cb8de222db",
+      "sha256": "c0c1488fa4d2b7f26236fd0775f6e57e530bef53059e80d82ee940521ab55b3f",
+      "owner": "generated"
+    },
+    {
+      "path": "storefront/tests/e2e/proxy.spec.ts",
+      "sha256": "34ec90e73590b4808368daf3e70dde1422379f52e9018033eb3f38e133b8db44",
       "owner": "generated"
     },
     {
@@ -1027,7 +1067,7 @@
     },
     {
       "path": "storefront/vite.config.ts",
-      "sha256": "3c7ece92c9ec9c98f654223ad297a3293e1a4f8d3798f3654fcb13d630e37d69",
+      "sha256": "3610e2d7d84567f9a3ae3bf7a2df046d30e9e311e1e887696cd1f3e110840ef8",
       "owner": "generated"
     },
     {

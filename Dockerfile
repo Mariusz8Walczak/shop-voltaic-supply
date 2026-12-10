@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Own-server image for the Voltaic Supply SSR storefront (React Router v7).
-# User-owned file (not in ecomm.lock.json): `ecomm generate --force` keeps it and `ecomm verify` ignores it.
+# User-owned file (owner: user in ecomm.lock.json): written once by the generator, kept by `ecomm generate --force`, ignored by `ecomm verify`.
 # Without SHOPIFY_STORE_DOMAIN / SHOPIFY_STOREFRONT_TOKEN the storefront runs on the built-in mock catalogue.
 
 ARG NODE_IMAGE=node:22-alpine
@@ -23,8 +23,9 @@ WORKDIR /app
 COPY --from=build --chown=node:node /prod/package.json ./package.json
 COPY --from=build --chown=node:node /prod/node_modules ./node_modules
 COPY --from=build --chown=node:node /prod/build ./build
+COPY --from=build --chown=node:node /repo/storefront/server.mjs ./server.mjs
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-  CMD node -e "fetch('http://127.0.0.1:'+(process.env.PORT||3000)+'/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
-CMD ["node", "node_modules/@react-router/serve/bin.js", "./build/server/index.js"]
+  CMD wget -q --spider http://127.0.0.1:3000/ || exit 1
+CMD ["node", "server.mjs"]

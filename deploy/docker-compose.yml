@@ -1,5 +1,6 @@
 # Own-server deployment: storefront (SSR, mock mode by default) behind Caddy with automatic HTTPS.
-# User-owned file (not in ecomm.lock.json). Usage, from the repo root:
+# User-owned file (owner: user in ecomm.lock.json): written once by the generator, kept by `ecomm generate --force`, ignored by `ecomm verify`.
+# Usage, from the repo root:
 #   DOMAIN=shop.example.com docker compose -f deploy/docker-compose.yml up -d --build
 # See docs/deploy.md.
 name: voltaic-supply
@@ -14,7 +15,7 @@ services:
     environment:
       NODE_ENV: production
       PORT: "3000"
-      # Live Shopify mode (optional): put the variables in ../.env and uncomment env_file.
+      # Live backend mode (optional): put the variables in ../.env and uncomment env_file.
     # env_file: ../.env
     expose:
       - "3000"

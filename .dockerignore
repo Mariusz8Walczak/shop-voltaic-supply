@@ -1,4 +1,5 @@
-# User-owned (not in ecomm.lock.json). Keeps secrets and local build output out of the image.
+# User-owned file (owner: user in ecomm.lock.json): written once by the generator, kept by `ecomm generate --force`, ignored by `ecomm verify`.
+# Keeps secrets and local build output out of the image.
 **/node_modules
 **/build
 **/.react-router
@@ -6,5 +7,6 @@
 .env.*
 !.env.example
 .git
+.lighthouseci
 docs/reports
 *.log
