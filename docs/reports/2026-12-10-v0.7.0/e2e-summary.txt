@@ -1,0 +1,9 @@
+Generator 0.7.0 (shop commit f0fa6b2), 2026-12-10. Stack: deploy/docker-compose.yml, DOMAIN=localhost, https://localhost:8643, mock mode.
+Run with Playwright config extended by ignoreHTTPSErrors (Caddy local CA).
+
+Full suite against https://localhost:8643: 64 passed, 4 skipped, 2 failed.
+The 2 failures are tests/e2e/proxy.spec.ts (desktop, mobile), second assertion only: it sends a request without
+X-Forwarded-Proto and expects 400, which assumes the base URL is the bare HTTP server. Through Caddy that request is a
+genuine HTTPS request (Caddy sets X-Forwarded-Proto itself), so 200 is correct. Test-environment limitation, not a bug.
+
+proxy.spec.ts against the bare HTTP server (default webServer, E2E_PORT=4391): 2 passed.
